@@ -44,6 +44,7 @@ venv.bak/
 radar_chart.png
 bar_chart.png
 *.csv
+test_history.json
 
 # OS
 .DS_Store
